@@ -1,0 +1,380 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Admin — Portal Universitas Garut</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gold-accent': '#D4A017',
+        'success': '#1B6E3A',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#9A6700',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'info': '#1E5AA8',
+        'on-info': '#FFFFFF',
+        'info-container': '#DBEAFE',
+        'on-info-container': '#1E3A8A',
+        'light-primary': '#001538',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F2A56',
+        'light-on-primary-container': '#D8E2FF',
+        'light-secondary': '#795900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFC641',
+        'light-on-secondary-container': '#261A00',
+        'light-tertiary': '#2A1000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#492000',
+        'light-on-tertiary-container': '#FFDCC7',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FD',
+        'light-on-background': '#1A1B1F',
+        'light-surface': '#FAF9FD',
+        'light-surface-dim': '#DBD9DE',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F7',
+        'light-surface-container': '#EFEDF2',
+        'light-surface-container-high': '#E9E7EC',
+        'light-surface-container-highest': '#E3E2E6',
+        'light-on-surface': '#1A1B1F',
+        'light-surface-variant': '#E1E2EC',
+        'light-on-surface-variant': '#44474F',
+        'light-outline': '#747780',
+        'light-outline-variant': '#C4C6D0',
+        'light-inverse-surface': '#2F3034',
+        'light-inverse-on-surface': '#F2F0F4',
+        'light-inverse-primary': '#AFC6FC',
+        'dark-primary': '#AFC6FC',
+        'dark-on-primary': '#162F5B',
+        'dark-primary-container': '#0F2A56',
+        'dark-on-primary-container': '#D8E2FF',
+        'dark-secondary': '#F6BE39',
+        'dark-on-secondary': '#402D00',
+        'dark-secondary-container': '#C59300',
+        'dark-on-secondary-container': '#37332E',
+        'dark-tertiary': '#FEB789',
+        'dark-on-tertiary': '#4F2503',
+        'dark-tertiary-container': '#492000',
+        'dark-on-tertiary-container': '#FFDCC7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121316',
+        'dark-on-background': '#E3E2E6',
+        'dark-surface': '#121316',
+        'dark-surface-dim': '#121316',
+        'dark-surface-bright': '#38393D',
+        'dark-surface-container-lowest': '#0D0E11',
+        'dark-surface-container-low': '#1A1B1F',
+        'dark-surface-container': '#1F1F23',
+        'dark-surface-container-high': '#292A2D',
+        'dark-surface-container-highest': '#343538',
+        'dark-on-surface': '#E3E2E6',
+        'dark-surface-variant': '#44474F',
+        'dark-on-surface-variant': '#C4C6D0',
+        'dark-outline': '#8E909A',
+        'dark-outline-variant': '#44474F',
+        'dark-inverse-surface': '#E3E2E6',
+        'dark-inverse-on-surface': '#2F3034',
+        'dark-inverse-primary': '#475E8D',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '72px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Spectral"', 'sans-serif'],
+        'headline': ['"Lato"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&amp;family=Source+Code+Pro:wght@500&amp;family=Spectral:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex bg-light-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Shared Admin Sidebar -->
+    <aside class="w-64 shrink-0 min-h-[1024px] bg-light-primary text-light-on-primary flex flex-col justify-between border-r border-light-primary-container" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col">
+        <div class="px-gutter-lg py-gutter-lg border-b border-light-primary-container flex items-center gap-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrD3GnDjsMSs0Ji9Xhj3fXMkjtZA8mpWlJI05-c22JXS5tdzZt3x7WFm6Pf-nYlvhKIgPBcz9S73dChUd2hkRnn7XWSqI85puHmt8CnlkBGrW1FGwf_M9JkyW_QD2eeOWhEMCeOiUlj8_9tV81p1yE6Cnl2SOGnf89KB5LzAeRbM6iPgkX4KOtAr_OJqJqweQbllSe_4O5PlPOOVzBAtBojROtpofc3WUkN1hPs6NNmHopdo" alt="Lambang Universitas Garut" class="w-10 h-10 rounded object-cover">
+          <div class="flex flex-col">
+            <span class="font-display text-title-md text-light-on-primary leading-tight">UNIGA Admin</span>
+            <span class="font-label text-label-md text-light-secondary-container">Portal Redaksi</span>
+          </div>
+        </div>
+
+        <nav aria-label="Menu Admin" class="p-gutter-md flex flex-col gap-gutter-xs">
+          <a href="DashboardAdmin.html" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+            <span>Dashboard</span>
+          </a>
+          <a href="../kelola-berita/KelolaBerita.html" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">newspaper</span>
+              <span>Kelola Berita</span>
+            </span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center min-w-6 h-6 px-gutter-xs rounded-full bg-light-primary text-light-secondary-container font-label text-label-md tabular-nums">4</span>
+          </a>
+          <a href="#" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">campaign</span>
+            <span>Pengumuman</span>
+          </a>
+          <a href="#" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">school</span>
+            <span>Program Studi</span>
+          </a>
+          <a href="#" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">apartment</span>
+            <span>Fasilitas Kampus</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-gutter-md border-t border-light-primary-container flex flex-col gap-gutter-xs">
+        <a href="../beranda/BerandaPortal.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">open_in_new</span>
+          <span>Lihat Portal Publik</span>
+        </a>
+        <a href="../login-admin/LoginAdmin.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">logout</span>
+          <span>Keluar</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Shared Admin Top Bar -->
+      <header class="h-16 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-xl flex items-center justify-between gap-gutter-md">
+        <h1 class="font-display text-headline-md text-light-primary">Dashboard Ringkasan Portal</h1>
+        <div class="flex items-center gap-gutter-md">
+          <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">13 Des 2026</span>
+          <div class="flex items-center gap-gutter-sm pl-gutter-md border-l border-light-outline-variant">
+            <div class="w-9 h-9 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-label text-label-md">HA</div>
+            <div class="flex flex-col">
+              <span class="font-label text-label-md text-light-on-surface">Hendra Wijaya</span>
+              <span class="font-label text-label-md text-light-on-surface-variant">Admin Humas</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="flex-1 p-gutter-xl flex flex-col gap-gutter-xl">
+
+        <!-- 4 Metric Cards -->
+        <section aria-label="Statistik Portal" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <article class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-on-surface-variant">Total Berita Terbit</span>
+              <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">article</span>
+            </div>
+            <p class="font-display text-display-md text-light-primary tabular-nums">148</p>
+            <span class="font-label text-label-md text-success">+6 artikel bulan ini</span>
+          </article>
+
+          <article class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-on-surface-variant">Pengumuman Aktif</span>
+              <span class="material-symbols-outlined text-[22px] text-light-secondary" aria-hidden="true">campaign</span>
+            </div>
+            <p class="font-display text-display-md text-light-primary tabular-nums">12</p>
+            <span class="font-label text-label-md text-light-on-surface-variant">3 prioritas utama</span>
+          </article>
+
+          <article class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-on-surface-variant">Draf Menunggu</span>
+              <span class="material-symbols-outlined text-[22px] text-warning" aria-hidden="true">edit_document</span>
+            </div>
+            <p class="font-display text-display-md text-light-primary tabular-nums">4</p>
+            <span class="font-label text-label-md text-warning">Perlu tinjauan redaksi</span>
+          </article>
+
+          <article class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-on-surface-variant">Kunjungan Bulanan</span>
+              <span class="material-symbols-outlined text-[22px] text-info" aria-hidden="true">visibility</span>
+            </div>
+            <p class="font-display text-display-md text-light-primary tabular-nums">42.850</p>
+            <span class="font-label text-label-md text-success">+14,2% dari bulan lalu</span>
+          </article>
+        </section>
+
+        <!-- Recent Articles Table + Quick Actions -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+          <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <h2 class="font-headline text-headline-sm text-light-primary">Publikasi Berita Terbaru</h2>
+              <a href="../kelola-berita/KelolaBerita.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-secondary">
+                <span>Kelola Semua Berita</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+
+            <!-- COMPONENT: table-standard -->
+            <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto rounded-md border border-light-outline-variant bg-light-surface-container-lowest">
+              <table class="w-full text-left border-collapse">
+                <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                  <tr>
+                    <th scope="col" class="px-gutter-lg py-gutter-md">
+                      <span class="font-label text-label-md text-light-on-surface-variant uppercase" data-design-text-token="label-md">Judul Artikel</span>
+                    </th>
+                    <th scope="col" class="px-gutter-lg py-gutter-md">
+                      <span class="font-label text-label-md text-light-on-surface-variant uppercase" data-design-text-token="label-md">Kategori</span>
+                    </th>
+                    <th scope="col" class="px-gutter-lg py-gutter-md">
+                      <span class="font-label text-label-md text-light-on-surface-variant uppercase" data-design-text-token="label-md">Status</span>
+                    </th>
+                    <th scope="col" class="px-gutter-lg py-gutter-md">
+                      <span class="font-label text-label-md text-light-on-surface-variant uppercase" data-design-text-token="label-md">Tanggal</span>
+                    </th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant">
+                  <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Wisuda Sarjana dan Pascasarjana Angkatan XLII</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Akademik</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-md">Terbit</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">12 Des 2026</span>
+                    </td>
+                  </tr>
+                  <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Tim Peneliti MIPA Raih Hibah Riset Terapan</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Riset</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-md">Terbit</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">09 Des 2026</span>
+                    </td>
+                  </tr>
+                  <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Jadwal Orientasi Mahasiswa Baru Gelombang I</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Kemahasiswaan</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-md">Draf</span>
+                    </td>
+                    <td class="px-gutter-lg py-gutter-md">
+                      <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">08 Des 2026</span>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="lg:col-span-4 rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-sm text-light-primary">Aksi Cepat Redaksi</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant">
+              Tambahkan berita resmi atau perbarui pengumuman akademik yang tampil di beranda portal.
+            </p>
+            <!-- COMPONENT: button-with-icon -->
+            <a href="../kelola-berita/KelolaBerita.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-10 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Tulis Berita Baru</span>
+            </a>
+            <a href="../berita/DaftarDanDetailBerita.html" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-10 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Pratinjau Halaman Berita</span>
+            </a>
+          </div>
+
+        </section>
+
+      </main>
+    </div>
+
+  </div>
+
+
+</body></html>

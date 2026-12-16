@@ -1,0 +1,662 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda — Portal Resmi Universitas Garut</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gold-accent': '#D4A017',
+        'success': '#1B6E3A',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#9A6700',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'info': '#1E5AA8',
+        'on-info': '#FFFFFF',
+        'info-container': '#DBEAFE',
+        'on-info-container': '#1E3A8A',
+        'light-primary': '#001538',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F2A56',
+        'light-on-primary-container': '#D8E2FF',
+        'light-secondary': '#795900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFC641',
+        'light-on-secondary-container': '#261A00',
+        'light-tertiary': '#2A1000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#492000',
+        'light-on-tertiary-container': '#FFDCC7',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FD',
+        'light-on-background': '#1A1B1F',
+        'light-surface': '#FAF9FD',
+        'light-surface-dim': '#DBD9DE',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F7',
+        'light-surface-container': '#EFEDF2',
+        'light-surface-container-high': '#E9E7EC',
+        'light-surface-container-highest': '#E3E2E6',
+        'light-on-surface': '#1A1B1F',
+        'light-surface-variant': '#E1E2EC',
+        'light-on-surface-variant': '#44474F',
+        'light-outline': '#747780',
+        'light-outline-variant': '#C4C6D0',
+        'light-inverse-surface': '#2F3034',
+        'light-inverse-on-surface': '#F2F0F4',
+        'light-inverse-primary': '#AFC6FC',
+        'dark-primary': '#AFC6FC',
+        'dark-on-primary': '#162F5B',
+        'dark-primary-container': '#0F2A56',
+        'dark-on-primary-container': '#D8E2FF',
+        'dark-secondary': '#F6BE39',
+        'dark-on-secondary': '#402D00',
+        'dark-secondary-container': '#C59300',
+        'dark-on-secondary-container': '#37332E',
+        'dark-tertiary': '#FEB789',
+        'dark-on-tertiary': '#4F2503',
+        'dark-tertiary-container': '#492000',
+        'dark-on-tertiary-container': '#FFDCC7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121316',
+        'dark-on-background': '#E3E2E6',
+        'dark-surface': '#121316',
+        'dark-surface-dim': '#121316',
+        'dark-surface-bright': '#38393D',
+        'dark-surface-container-lowest': '#0D0E11',
+        'dark-surface-container-low': '#1A1B1F',
+        'dark-surface-container': '#1F1F23',
+        'dark-surface-container-high': '#292A2D',
+        'dark-surface-container-highest': '#343538',
+        'dark-on-surface': '#E3E2E6',
+        'dark-surface-variant': '#44474F',
+        'dark-on-surface-variant': '#C4C6D0',
+        'dark-outline': '#8E909A',
+        'dark-outline-variant': '#44474F',
+        'dark-inverse-surface': '#E3E2E6',
+        'dark-inverse-on-surface': '#2F3034',
+        'dark-inverse-primary': '#475E8D',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '72px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Spectral"', 'sans-serif'],
+        'headline': ['"Lato"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&amp;family=Source+Code+Pro:wght@500&amp;family=Spectral:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Utility Bar -->
+    <div class="bg-light-primary text-light-on-primary border-b border-light-primary-container">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-lg">
+          <span class="inline-flex items-center gap-gutter-xs font-mono text-mono-md text-light-on-primary-container tabular-nums">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">call</span>
+            (0262) 544217
+          </span>
+          <span class="inline-flex items-center gap-gutter-xs font-body text-body-md text-light-on-primary-container">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">mail</span>
+            rektorat@uniga.ac.id
+          </span>
+        </div>
+        <div class="flex items-center gap-gutter-md">
+          <a href="#sistem-informasi" class="font-label text-label-md text-light-on-primary-container hover:text-light-secondary-container transition-colors duration-state-change">SIAKAD Cloud</a>
+          <a href="#sistem-informasi" class="font-label text-label-md text-light-on-primary-container hover:text-light-secondary-container transition-colors duration-state-change">PMB UNIGA</a>
+          <a href="../login-admin/LoginAdmin.html" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-light-secondary-container hover:underline">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">lock</span>
+            Portal Admin
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Navbar -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="BerandaPortal.html" class="flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrD3GnDjsMSs0Ji9Xhj3fXMkjtZA8mpWlJI05-c22JXS5tdzZt3x7WFm6Pf-nYlvhKIgPBcz9S73dChUd2hkRnn7XWSqI85puHmt8CnlkBGrW1FGwf_M9JkyW_QD2eeOWhEMCeOiUlj8_9tV81p1yE6Cnl2SOGnf89KB5LzAeRbM6iPgkX4KOtAr_OJqJqweQbllSe_4O5PlPOOVzBAtBojROtpofc3WUkN1hPs6NNmHopdo" alt="Lambang Universitas Garut" class="w-12 h-12 rounded object-cover border border-light-outline-variant">
+          <div class="flex flex-col">
+            <span class="font-display text-headline-sm text-light-primary leading-tight">Universitas Garut</span>
+            <span class="font-label text-label-md text-light-on-surface-variant">Unggul, Mandiri, dan Berakhlak Mulia</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="BerandaPortal.html" aria-current="page" class="font-label text-label-lg text-light-primary border-b-2 border-light-secondary-container pb-1">Beranda</a>
+          <a href="#sambutan" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Profil</a>
+          <a href="../berita/DaftarDanDetailBerita.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Berita</a>
+          <a href="#pengumuman" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Pengumuman</a>
+          <a href="#prodi" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Program Studi</a>
+          <a href="#fasilitas" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Fasilitas</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-secondary -->
+          <a href="#prodi" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-[40px] rounded bg-light-secondary-container text-light-on-secondary-container hover:bg-gold-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Pendaftaran PMB</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Hero Slider -->
+      <section aria-label="Sorotan Utama" class="relative bg-light-primary overflow-hidden">
+        <div class="max-w-7xl mx-auto px-page-margin py-section-sm lg:py-section-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg z-10">
+            <div id="hero-slide-content" class="flex flex-col gap-gutter-md">
+              <span class="inline-flex self-start items-center px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">
+                Penerimaan Mahasiswa Baru 2026/2027
+              </span>
+              <h1 id="hero-title" class="font-display text-display-lg text-light-on-primary text-balance">
+                Membangun Generasi Cendekia dan Berdaya Saing Global
+              </h1>
+              <p id="hero-desc" class="font-body text-body-lg text-light-on-primary-container text-pretty max-w-prose">
+                Universitas Garut menghadirkan 8 fakultas dan 30 program studi terakreditasi dengan dukungan riset terapan serta lingkungan kampus yang asri di Tatar Garut.
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <a href="#prodi" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-[44px] rounded bg-light-secondary-container text-light-on-secondary-container hover:bg-gold-accent transition-colors duration-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Jelajahi Program Studi</span>
+              </a>
+              <a href="../berita/DaftarDanDetailBerita.html" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-[44px] rounded border border-light-on-primary-container text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+                <span class="font-label text-label-lg">Berita Kampus</span>
+              </a>
+            </div>
+            <!-- Slider Controls -->
+            <div class="flex items-center gap-gutter-md pt-gutter-sm">
+              <button type="button" onclick="prevSlide()" aria-label="Slide sebelumnya" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-light-on-primary-container text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_left</span>
+              </button>
+              <div class="flex items-center gap-gutter-sm" role="tablist" aria-label="Pilih slide">
+                <button type="button" onclick="setSlide(0)" id="dot-0" class="w-8 h-2 rounded-full bg-light-secondary-container transition-colors duration-state-change" aria-label="Slide 1"></button>
+                <button type="button" onclick="setSlide(1)" id="dot-1" class="w-2.5 h-2 rounded-full bg-light-on-primary-container opacity-50 transition-colors duration-state-change" aria-label="Slide 2"></button>
+                <button type="button" onclick="setSlide(2)" id="dot-2" class="w-2.5 h-2 rounded-full bg-light-on-primary-container opacity-50 transition-colors duration-state-change" aria-label="Slide 3"></button>
+              </div>
+              <button type="button" onclick="nextSlide()" aria-label="Slide berikutnya" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-light-on-primary-container text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="rounded-lg overflow-hidden border-2 border-light-secondary-container/40 shadow-lg bg-light-primary-container">
+              <img id="hero-image" src="https://lh3.googleusercontent.com/aida/ALJJyrD_KJTMKuqV19ZFB8nFTqWR6Bk235s5ySLWesEmxgP21Om3t3sC2Fm-DFc0gF5GhOkQ6FECXUkBgdO-urAvPhgDC61vHxKDioiQMMaMgh86dcij_L7HVyLxWy9FZ_BoriP9-tJQ-T7XR-3OSYqrxxw8WNsArkVlpCk1PHUBJoakZfPs8_Gp4lR92Te3dr7rqvOIiOfJ6hnuSn9-laq3gN4OOed_rkoZCrCpsq6-xCvLeCJvh1oItfn93fc" alt="Gedung Utama Kampus I Universitas Garut" class="w-full h-[360px] object-cover">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sambutan Pimpinan -->
+      <section id="sambutan" class="bg-light-surface-container-lowest border-b border-light-outline-variant py-section-lg">
+        <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-4 flex justify-center">
+            <div class="w-full max-w-[320px] rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAOe9cCFZ-YevPnRIXeF8uW4Lq849S4Ku6vYQW861gl-EcBykgyZsQLezdIFiJAYZdt9hWqgAhA9VaSKIMRNAuZw52ztBIQeLB6O5Ej1YdvukSg29AL5UThSMVst_fygSElXbbO24y6ei43GA_rL1bXaAhWMNrnHiPY7l-yXAau8pW-jnR6d1-F4Ms0p5Ydgp7yv4NZd_teHPe74ue031dKZke-t4VCKN3IX05BmL7kHusWSQ" alt="Dr. Irfan Nabhani, S.E., M.T., Rektor Universitas Garut" class="w-full h-[380px] object-cover object-top">
+            </div>
+          </div>
+          <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+            <span class="font-label text-label-md text-light-secondary uppercase">Sambutan Pimpinan</span>
+            <h2 class="font-display text-display-md text-light-primary text-balance">
+              Merawat Tradisi Keilmuan, Menggerakkan Inovasi untuk Masyarakat
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+              Assalamu&#39;alaikum warahmatullahi wabarakatuh. Universitas Garut terus berkomitmen menghadirkan pendidikan tinggi yang bermutu, relevan dengan kebutuhan industri dan pembangunan daerah, serta berlandaskan nilai-nilai keislaman dan kearifan lokal.
+            </p>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose">
+              Melalui penguatan riset kolaboratif, tata kelola digital, dan kemitraan strategis nasional maupun internasional, kami mengundang putra-putri terbaik bangsa untuk bertumbuh bersama di kampus kami.
+            </p>
+            <div class="pt-gutter-sm border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+              <div>
+                <p class="font-title text-title-md text-light-primary">Dr. Irfan Nabhani, S.E., M.T.</p>
+                <p class="font-body text-body-md text-light-on-surface-variant">Rektor Universitas Garut</p>
+              </div>
+              <a href="#prodi" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors duration-state-change">
+                <span>Profil Pimpinan &amp; Struktur</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Berita & Pengumuman -->
+      <section id="pengumuman" class="py-section-lg bg-light-surface">
+        <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+
+          <!-- Berita Terbaru (8 cols) -->
+          <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+            <div class="flex items-end justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-md">
+              <div>
+                <span class="font-label text-label-md text-light-secondary uppercase">Kabar Kampus</span>
+                <h2 class="font-display text-headline-lg text-light-primary">Berita Terkini</h2>
+              </div>
+              <a href="../berita/DaftarDanDetailBerita.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors duration-state-change">
+                <span>Lihat Semua Berita</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+              <!-- COMPONENT: card-elevated -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col h-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden shadow-sm">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBH4_KDzz5R_ew5uIPDUNOwl4steuXSe3-uEeZeFucEtuTsBOoEKRt3bXwsoK5WET1FLipFjXJsdN3m7O7VJ6OJ09vNq2VAAvzXXGgOgkgjN2_zn7DZPp_CtdPeGJU8hZCf3gdWlvpUKuvHXfChtmckBpj5I5wwhFELnG6wPjbGOygICIcRcWgEAVdFjo-Rg3P3XZPGa1O1-Hing4IW9C8Ar9rF_yW3m2qtDk6pOwTIz55yAloS" alt="Wisuda Sarjana dan Pascasarjana UNIGA" class="w-full h-48 object-cover">
+                <div class="p-gutter-lg flex flex-col flex-1 justify-between gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <span class="font-label text-label-md text-light-secondary uppercase" data-design-text-token="label-md">Akademik</span>
+                      <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">12 Des 2026</span>
+                    </div>
+                    <h3 class="font-title text-title-md text-light-on-surface text-balance" data-design-text-token="title-md">
+                      Wisuda Sarjana dan Pascasarjana Angkatan XLII Meluluskan 840 Wisudawan
+                    </h3>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                      Prosesi sidang senat terbuka berlangsung khidmat di Auditorium Kampus I dengan penghargaan bagi lulusan berprestasi.
+                    </p>
+                  </div>
+                  <a href="../berita/DaftarDanDetailBerita.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-secondary">
+                    <span>Baca Selengkapnya</span>
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </div>
+              </article>
+
+              <!-- COMPONENT: card-elevated -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col h-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden shadow-sm">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD_HRD5KKOiDiR_YQ56fsKcmlHrgu8O48s3CWrKfXnfTNompsq2Mdfa8Mf62G2tTHgmj6EU7wtkJEiyciLlaETAv9K5ARITPUlVkIrfAJvEzLElVcfAi_KDg2APVGkkyRSQn8OfV4LRiOhy1RARxjbiT22yKXUYG1bobX074zn8fhMnZ1tqAESArKF_8OHaVvKEYkVOWiADj-k-sHnI-sGHYIHO1uBefFojvbfuhkqiMmeHrAE" alt="Penelitian Laboratorium Farmasi dan Pertanian UNIGA" class="w-full h-48 object-cover">
+                <div class="p-gutter-lg flex flex-col flex-1 justify-between gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <span class="font-label text-label-md text-light-secondary uppercase" data-design-text-token="label-md">Riset &amp; Inovasi</span>
+                      <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">09 Des 2026</span>
+                    </div>
+                    <h3 class="font-title text-title-md text-light-on-surface text-balance" data-design-text-token="title-md">
+                      Tim Peneliti Fakultas MIPA dan Pertanian Raih Hibah Nasional Riset Terapan
+                    </h3>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                      Pengembangan ekstrak herbal khas Garut menjadi produk fitofarmaka terstandar siap memasuki tahap uji klinis lanjutan.
+                    </p>
+                  </div>
+                  <a href="../berita/DaftarDanDetailBerita.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-secondary">
+                    <span>Baca Selengkapnya</span>
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Pengumuman Resmi (4 cols) -->
+          <div class="lg:col-span-4 flex flex-col gap-gutter-lg">
+            <div class="flex items-end justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-md">
+              <div>
+                <span class="font-label text-label-md text-light-secondary uppercase">Informasi Resmi</span>
+                <h2 class="font-display text-headline-lg text-light-primary">Pengumuman</h2>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-md">
+              <!-- COMPONENT: card-action -->
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg gap-gutter-sm">
+                <header class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-md">Penting</span>
+                    <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">10 Des 2026</span>
+                  </div>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Jadwal Registrasi Ulang Semester Genap 2026/2027</h3>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Pembayaran UKT dan pengisian KRS dibuka melalui SIAKAD Cloud mulai 4 hingga 22 Januari 2027.
+                </p>
+              </article>
+
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg gap-gutter-sm">
+                <header class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-info-container text-on-info-container font-label text-label-md">Beasiswa</span>
+                    <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">06 Des 2026</span>
+                  </div>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Seleksi Beasiswa Prestasi Yayasan Universitas Garut</h3>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Terbuka bagi mahasiswa aktif semester 3 dan 5 dengan indeks prestasi kumulatif minimal 3,60.
+                </p>
+              </article>
+
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg gap-gutter-sm">
+                <header class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-md">Akademik</span>
+                    <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">02 Des 2026</span>
+                  </div>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Pendaftaran Yudisium Periode Februari 2027</h3>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Berkas bebas pustaka dan pengesahan skripsi diserahkan ke bagian akademik fakultas masing-masing.
+                </p>
+              </article>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Program Studi -->
+      <section id="prodi" class="py-section-lg bg-light-surface-container-low border-y border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-wrap items-end justify-between gap-gutter-md">
+            <div>
+              <span class="font-label text-label-md text-light-secondary uppercase">Pendidikan Tinggi</span>
+              <h2 class="font-display text-headline-lg text-light-primary">Fakultas &amp; Program Studi Unggulan</h2>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-md">
+              Delapan fakultas dan program pascasarjana yang dirancang selaras dengan kebutuhan profesi modern.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- COMPONENT: card-interactive -->
+            <a href="#prodi" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col h-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg gap-gutter-sm hover:border-light-primary transition-colors duration-state-change">
+              <div class="flex items-center justify-between">
+                <span class="material-symbols-outlined text-[28px] text-light-primary" aria-hidden="true">account_balance</span>
+                <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">Unggul</span>
+              </div>
+              <h3 class="font-title text-title-md text-light-on-surface group-hover:text-light-primary" data-design-text-token="title-md">Fakultas Ekonomi</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">S1 Manajemen, S1 Akuntansi, dan S1 Bisnis Digital.</p>
+            </a>
+
+            <a href="#prodi" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col h-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg gap-gutter-sm hover:border-light-primary transition-colors duration-state-change">
+              <div class="flex items-center justify-between">
+                <span class="material-symbols-outlined text-[28px] text-light-primary" aria-hidden="true">engineering</span>
+                <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-info-container text-on-info-container font-label text-label-md">Baik Sekali</span>
+              </div>
+              <h3 class="font-title text-title-md text-light-on-surface group-hover:text-light-primary" data-design-text-token="title-md">Fakultas Teknik</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">S1 Teknik Elektro, S1 Teknik Sipil, dan S1 Teknik Informatika.</p>
+            </a>
+
+            <a href="#prodi" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col h-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg gap-gutter-sm hover:border-light-primary transition-colors duration-state-change">
+              <div class="flex items-center justify-between">
+                <span class="material-symbols-outlined text-[28px] text-light-primary" aria-hidden="true">biotech</span>
+                <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-info-container text-on-info-container font-label text-label-md">Baik Sekali</span>
+              </div>
+              <h3 class="font-title text-title-md text-light-on-surface group-hover:text-light-primary" data-design-text-token="title-md">Fakultas MIPA</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">S1 Farmasi, Profesi Apoteker, dan S1 Kimia Terapan.</p>
+            </a>
+
+            <a href="#prodi" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col h-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg gap-gutter-sm hover:border-light-primary transition-colors duration-state-change">
+              <div class="flex items-center justify-between">
+                <span class="material-symbols-outlined text-[28px] text-light-primary" aria-hidden="true">school</span>
+                <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">Unggul</span>
+              </div>
+              <h3 class="font-title text-title-md text-light-on-surface group-hover:text-light-primary" data-design-text-token="title-md">Program Pascasarjana</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-balance" data-design-text-token="body-md">Magister Manajemen, Magister Ilmu Administrasi Negara, dan Pendidikan Islam.</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Fasilitas Kampus -->
+      <section id="fasilitas" class="py-section-lg bg-light-surface-container-lowest border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div>
+              <span class="font-label text-label-md text-light-secondary uppercase">Sarana &amp; Prasarana</span>
+              <h2 class="font-display text-headline-lg text-light-primary">Fasilitas Penunjang Akademik Modern</h2>
+            </div>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+              Empat kawasan kampus di Kabupaten Garut dilengkapi fasilitas pembelajaran terpadu untuk mendukung riset, praktikum, dan kegiatan kemahasiswaan.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">local_library</span>
+                <div>
+                  <h3 class="font-title text-title-md text-light-on-surface">Perpustakaan Terpadu</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant">Akses koleksi cetak dan repositori jurnal digital.</p>
+                </div>
+              </div>
+              <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">science</span>
+                <div>
+                  <h3 class="font-title text-title-md text-light-on-surface">Laboratorium Riset</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant">Lab Farmasi, Teknik, Komputer, dan Agroteknologi.</p>
+                </div>
+              </div>
+              <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">mosque</span>
+                <div>
+                  <h3 class="font-title text-title-md text-light-on-surface">Masjid Kampus</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant">Pusat pembinaan karakter dan kajian keislaman.</p>
+                </div>
+              </div>
+              <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">sports_basketball</span>
+                <div>
+                  <h3 class="font-title text-title-md text-light-on-surface">Gelanggang Mahasiswa</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant">Auditorium utama dan sarana olahraga terpadu.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="rounded-lg overflow-hidden border border-light-outline-variant shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJ3ReRmy6IJrNtsixN7chBH349mpHYxyBH7hH7Tvo6D_6OYeQ-tXFaYDQE9IiHEP-Gv66g8UQXZngG9TNICdgTQ90NjVoltCJnGqqpJynf-lAnm1xI0H40U4iUBpE2NqzVE8mQ3Kblu4vTHJu0czU4qD5mxOuNSESSj0qSlv32e40DYHxhyuzmqGZgM1xlPqn7ZGF_QVDWDZus934Q_-1Dxce3aNuf6dX5wyMwVD4pNL2PkKE14nFxyDF-TBK5DA" alt="Perpustakaan Terpadu Universitas Garut" class="w-full h-[380px] object-cover">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimoni Alumni & Mahasiswa -->
+      <section class="py-section-lg bg-light-surface">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="text-center max-w-2xl mx-auto flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-secondary uppercase">Suara Sivitas</span>
+            <h2 class="font-display text-headline-lg text-light-primary">Testimoni Alumni &amp; Mahasiswa</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article class="flex flex-col justify-between h-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg gap-gutter-md">
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                &#34;Pembelajaran berbasis proyek di Fakultas Kewirausahaan UNIGA membekali saya untuk merintis usaha ekspor kopi Priangan sejak semester akhir.&#34;
+              </p>
+              <div class="pt-gutter-sm border-t border-light-outline-variant">
+                <p class="font-title text-title-md text-light-primary">Rizky Fauzan, S.E.</p>
+                <p class="font-label text-label-md text-light-on-surface-variant">Alumni 2024 — Manajemen</p>
+              </div>
+            </article>
+
+            <article class="flex flex-col justify-between h-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg gap-gutter-md">
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                &#34;Fasilitas laboratorium farmasi dan bimbingan dosen peneliti sangat membantu kami lolos pendanaan PKM tingkat nasional tahun ini.&#34;
+              </p>
+              <div class="pt-gutter-sm border-t border-light-outline-variant">
+                <p class="font-title text-title-md text-light-primary">Siti Rahmawati</p>
+                <p class="font-label text-label-md text-light-on-surface-variant">Mahasiswa Semester 7 — Farmasi</p>
+              </div>
+            </article>
+
+            <article class="flex flex-col justify-between h-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg gap-gutter-md">
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                &#34;Program Magister Ilmu Administrasi Negara memberikan perspektif kebijakan publik yang aplikatif bagi tugas saya di pemerintahan daerah.&#34;
+              </p>
+              <div class="pt-gutter-sm border-t border-light-outline-variant">
+                <p class="font-title text-title-md text-light-primary">Dede Kurniawan, M.A.P.</p>
+                <p class="font-label text-label-md text-light-on-surface-variant">Alumni Pascasarjana 2025</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer Tautan Sistem Informasi -->
+    <footer id="sistem-informasi" class="bg-light-primary text-light-on-primary border-t-4 border-light-secondary-container">
+      <div class="max-w-7xl mx-auto px-page-margin py-section-sm grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+        <div class="md:col-span-5 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD3GnDjsMSs0Ji9Xhj3fXMkjtZA8mpWlJI05-c22JXS5tdzZt3x7WFm6Pf-nYlvhKIgPBcz9S73dChUd2hkRnn7XWSqI85puHmt8CnlkBGrW1FGwf_M9JkyW_QD2eeOWhEMCeOiUlj8_9tV81p1yE6Cnl2SOGnf89KB5LzAeRbM6iPgkX4KOtAr_OJqJqweQbllSe_4O5PlPOOVzBAtBojROtpofc3WUkN1hPs6NNmHopdo" alt="Lambang Universitas Garut" class="w-11 h-11 rounded object-cover">
+            <div>
+              <p class="font-display text-headline-sm text-light-on-primary">Universitas Garut</p>
+              <p class="font-label text-label-md text-light-secondary-container">Yayasan Universitas Garut</p>
+            </div>
+          </div>
+          <p class="font-body text-body-md text-light-on-primary-container max-w-sm">
+            Kampus I: Jl. Raya Samarang No. 52A, Kec. Tarogong Kaler, Kabupaten Garut, Jawa Barat 44151.
+          </p>
+        </div>
+
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-light-secondary-container">Sistem Informasi Terpadu</h3>
+          <ul class="grid grid-cols-2 gap-gutter-sm font-body text-body-md text-light-on-primary-container">
+            <li><a href="#" class="hover:text-light-secondary-container transition-colors">SIAKAD Cloud</a></li>
+            <li><a href="#" class="hover:text-light-secondary-container transition-colors">E-Learning UNIGA</a></li>
+            <li><a href="#" class="hover:text-light-secondary-container transition-colors">Portal PMB</a></li>
+            <li><a href="#" class="hover:text-light-secondary-container transition-colors">Jurnal UNIGA</a></li>
+            <li><a href="#" class="hover:text-light-secondary-container transition-colors">Repositori Ilmiah</a></li>
+            <li><a href="#" class="hover:text-light-secondary-container transition-colors">SIMPEG SDM</a></li>
+            <li><a href="#" class="hover:text-light-secondary-container transition-colors">SINTA Kemdiktisaintek</a></li>
+            <li><a href="#" class="hover:text-light-secondary-container transition-colors">SISTER Dikti</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-light-secondary-container">Tautan Portal</h3>
+          <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-primary-container">
+            <li><a href="../berita/DaftarDanDetailBerita.html" class="hover:text-light-secondary-container transition-colors">Daftar &amp; Detail Berita</a></li>
+            <li><a href="../login-admin/LoginAdmin.html" class="hover:text-light-secondary-container transition-colors">Login Administrator</a></li>
+            <li><a href="../dashboard-admin/DashboardAdmin.html" class="hover:text-light-secondary-container transition-colors">Dashboard Admin</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-light-primary-container">
+        <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md font-body text-body-md text-light-on-primary-container">
+          <span>© 2026 Universitas Garut. Seluruh hak cipta dilindungi.</span>
+          <span class="font-mono text-mono-md">uniga.ac.id</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script data-stitch-original-script="c1a00dc7dbca1860===../../images/hero_kampus_uniga.jpg|||aaab2c9979a092c0===../../images/berita_wisuda.jpg|||69c1edec9876e2ab===../../images/berita_riset.jpg">
+    const slides = [
+      {
+        title: "Membangun Generasi Cendekia dan Berdaya Saing Global",
+        desc: "Universitas Garut menghadirkan 8 fakultas dan 30 program studi terakreditasi dengan dukungan riset terapan serta lingkungan kampus yang asri di Tatar Garut.",
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrD_KJTMKuqV19ZFB8nFTqWR6Bk235s5ySLWesEmxgP21Om3t3sC2Fm-DFc0gF5GhOkQ6FECXUkBgdO-urAvPhgDC61vHxKDioiQMMaMgh86dcij_L7HVyLxWy9FZ_BoriP9-tJQ-T7XR-3OSYqrxxw8WNsArkVlpCk1PHUBJoakZfPs8_Gp4lR92Te3dr7rqvOIiOfJ6hnuSn9-laq3gN4OOed_rkoZCrCpsq6-xCvLeCJvh1oItfn93fc"
+      },
+      {
+        title: "Wisuda Sarjana dan Pascasarjana Angkatan XLII Tahun 2026",
+        desc: "Sebanyak 840 lulusan terbaik siap berkontribusi di dunia industri, pendidikan, pemerintahan, dan kewirausahaan di tingkat nasional.",
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrBH4_KDzz5R_ew5uIPDUNOwl4steuXSe3-uEeZeFucEtuTsBOoEKRt3bXwsoK5WET1FLipFjXJsdN3m7O7VJ6OJ09vNq2VAAvzXXGgOgkgjN2_zn7DZPp_CtdPeGJU8hZCf3gdWlvpUKuvHXfChtmckBpj5I5wwhFELnG6wPjbGOygICIcRcWgEAVdFjo-Rg3P3XZPGa1O1-Hing4IW9C8Ar9rF_yW3m2qtDk6pOwTIz55yAloS"
+      },
+      {
+        title: "Penguatan Riset Terapan dan Hilirisasi Inovasi Kampus",
+        desc: "Kolaborasi lintas fakultas mendorong lahirnya penelitian unggulan di bidang farmasi bahan alam, ketahanan pangan, dan ekonomi kreatif.",
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrD_HRD5KKOiDiR_YQ56fsKcmlHrgu8O48s3CWrKfXnfTNompsq2Mdfa8Mf62G2tTHgmj6EU7wtkJEiyciLlaETAv9K5ARITPUlVkIrfAJvEzLElVcfAi_KDg2APVGkkyRSQn8OfV4LRiOhy1RARxjbiT22yKXUYG1bobX074zn8fhMnZ1tqAESArKF_8OHaVvKEYkVOWiADj-k-sHnI-sGHYIHO1uBefFojvbfuhkqiMmeHrAE"
+      }
+    ];
+    let currentSlide = 0;
+    function setSlide(idx) {
+      currentSlide = idx;
+      document.getElementById("hero-title").textContent = slides[idx].title;
+      document.getElementById("hero-desc").textContent = slides[idx].desc;
+      document.getElementById("hero-image").src = slides[idx].image;
+      for (let i = 0; i < slides.length; i++) {
+        const dot = document.getElementById("dot-" + i);
+        if (i === idx) {
+          dot.className = "w-8 h-2 rounded-full bg-light-secondary-container transition-colors duration-state-change";
+        } else {
+          dot.className = "w-2.5 h-2 rounded-full bg-light-on-primary-container opacity-50 transition-colors duration-state-change";
+        }
+      }
+    }
+    function nextSlide() { setSlide((currentSlide + 1) % slides.length); }
+    function prevSlide() { setSlide((currentSlide - 1 + slides.length) % slides.length); }
+  </script>
+
+
+</body></html>

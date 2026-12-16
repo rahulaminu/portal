@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#0F2A56"/>
+  <circle cx="820" cy="110" r="160" fill="#001538"/>
+  <circle cx="150" cy="460" r="190" fill="#001538"/>
+  <rect x="140" y="180" width="680" height="240" rx="12" fill="#001538" stroke="#FFC641" stroke-width="3"/>
+  <polygon points="480,100 120,185 840,185" fill="#FFC641"/>
+  <rect x="200" y="230" width="72" height="140" rx="6" fill="#D8E2FF" opacity="0.22"/>
+  <rect x="310" y="230" width="72" height="140" rx="6" fill="#D8E2FF" opacity="0.22"/>
+  <rect x="444" y="250" width="72" height="170" rx="6" fill="#FFC641" opacity="0.85"/>
+  <rect x="578" y="230" width="72" height="140" rx="6" fill="#D8E2FF" opacity="0.22"/>
+  <rect x="688" y="230" width="72" height="140" rx="6" fill="#D8E2FF" opacity="0.22"/>
+  <text x="480" y="478" text-anchor="middle" fill="#D8E2FF" font-family="Georgia, serif" font-size="24" font-weight="700">KAMPUS I UNIVERSITAS GARUT</text>
+</svg>

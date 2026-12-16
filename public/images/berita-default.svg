@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#001538"/>
+  <rect x="60" y="60" width="840" height="420" rx="16" fill="#0F2A56" stroke="#FFC641" stroke-width="2"/>
+  <path d="M480 140L640 210L480 280L320 210L480 140Z" fill="#FFC641"/>
+  <path d="M380 245V330C380 355 425 375 480 375C535 375 580 355 580 330V245" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+  <line x1="620" y1="220" x2="620" y2="335" stroke="#FFC641" stroke-width="6"/>
+  <circle cx="620" cy="345" r="12" fill="#FFC641"/>
+  <text x="480" y="435" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, serif" font-size="26" font-weight="700">WISUDA SARJANA &amp; PASCASARJANA UNIGA</text>
+</svg>
