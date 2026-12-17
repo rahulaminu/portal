@@ -61,7 +61,7 @@
             <article class="lg:col-span-7 rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden">
                 @if ($activePost)
                     @if ($activePost->image_path || $activePost->type === 'news')
-                        <img src="{{ $activePost->imageUrl() }}" alt="{{ $activePost->title }}" class="w-full h-64 sm:h-[320px] object-cover bg-light-surface-container-low">
+                        <img src="{{ $activePost->imageUrl() }}" alt="{{ $activePost->title }}" loading="lazy" class="w-full h-64 sm:h-[320px] object-cover bg-light-surface-container-low">
                     @endif
                     <div class="p-6 sm:p-gutter-xl flex flex-col gap-gutter-lg">
                         <header class="flex flex-col gap-gutter-sm border-b border-light-outline-variant pb-gutter-md">

@@ -20,7 +20,7 @@
             <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
                 @forelse ($facilities as $facility)
                     <article class="flex flex-col rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden">
-                        <img src="{{ $facility->imageUrl() }}" alt="{{ $facility->name }}" class="w-full h-56 object-cover bg-light-surface-container-low">
+                        <img src="{{ $facility->imageUrl() }}" alt="{{ $facility->name }}" loading="lazy" class="w-full h-56 object-cover bg-light-surface-container-low">
                         <div class="p-gutter-lg flex flex-col gap-gutter-xs">
                             <div class="flex items-center justify-between gap-gutter-sm">
                                 <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-info-container text-on-info-container font-label text-label-md">

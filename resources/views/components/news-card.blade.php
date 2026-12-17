@@ -1,7 +1,7 @@
 @props(['post'])
 
 <article class="flex flex-col h-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden shadow-sm">
-    <img src="{{ $post->imageUrl() }}" alt="{{ $post->title }}" class="w-full h-48 object-cover bg-light-surface-container-low">
+    <img src="{{ $post->imageUrl() }}" alt="{{ $post->title }}" loading="lazy" class="w-full h-48 object-cover bg-light-surface-container-low">
     <div class="p-gutter-lg flex flex-col flex-1 justify-between gap-gutter-md">
         <div class="flex flex-col gap-gutter-xs">
             <div class="flex items-center justify-between gap-gutter-sm">

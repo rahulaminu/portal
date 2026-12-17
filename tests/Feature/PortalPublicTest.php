@@ -54,7 +54,9 @@ class PortalPublicTest extends TestCase
         $draft = Post::factory()->draft()->create(['title' => 'Artikel Draf Rahasia']);
 
         $this->get('/berita')->assertOk()->assertDontSee('Artikel Draf Rahasia');
-        $this->get(route('posts.show', $draft))->assertNotFound();
+        $this->get(route('posts.show', $draft))
+            ->assertNotFound()
+            ->assertSee('Halaman Tidak Ditemukan');
     }
 
     public function test_public_search_filters_posts_and_study_programs(): void

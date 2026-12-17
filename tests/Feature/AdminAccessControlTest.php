@@ -68,7 +68,9 @@ class AdminAccessControlTest extends TestCase
         $this->actingAs($editor)->get('/admin/berita')->assertOk();
         $this->actingAs($editor)->get('/admin/pengumuman')->assertOk();
 
-        $this->actingAs($editor)->get('/admin/pengguna')->assertForbidden();
+        $this->actingAs($editor)->get('/admin/pengguna')
+            ->assertForbidden()
+            ->assertSee('Akses Ditolak');
         $this->actingAs($editor)->post('/admin/pengguna', [])->assertForbidden();
         $this->actingAs($editor)->get('/admin/program-studi')->assertForbidden();
         $this->actingAs($editor)->get('/admin/hero-slider')->assertForbidden();

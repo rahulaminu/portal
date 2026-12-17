@@ -38,7 +38,7 @@
             <div class="lg:col-span-5">
                 @if ($welcomePage)
                     <article class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-xl flex flex-col gap-gutter-md">
-                        <img src="{{ $welcomePage->imageUrl() }}" alt="{{ $welcomePage->meta['leader_name'] ?? 'Rektor' }}" class="w-full h-72 object-cover object-top rounded-md border border-light-outline-variant">
+                        <img src="{{ $welcomePage->imageUrl() }}" alt="{{ $welcomePage->meta['leader_name'] ?? 'Rektor' }}" loading="lazy" class="w-full h-72 object-cover object-top rounded-md border border-light-outline-variant">
                         <span class="font-label text-label-md text-light-secondary uppercase">{{ $welcomePage->subtitle ?: 'Sambutan Pimpinan' }}</span>
                         <h2 class="font-display text-headline-sm text-light-primary">{{ $welcomePage->title }}</h2>
                         <div class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface-variant">

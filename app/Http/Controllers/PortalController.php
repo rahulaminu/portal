@@ -20,7 +20,7 @@ class PortalController extends Controller
         $news = Post::published()
             ->ofType(Post::TYPE_NEWS)
             ->latest('published_at')
-            ->limit(2)
+            ->limit(4)
             ->get();
         $announcements = Post::published()
             ->ofType(Post::TYPE_ANNOUNCEMENT)

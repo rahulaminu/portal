@@ -15,9 +15,24 @@
              x-data="{
                 slides: @js($slideItems),
                 current: 0,
+                timer: null,
+                start() {
+                    if (this.slides.length <= 1 || this.timer) return;
+                    this.timer = setInterval(() => this.next(), 6000);
+                },
+                stop() {
+                    if (this.timer) {
+                        clearInterval(this.timer);
+                        this.timer = null;
+                    }
+                },
+                init() { this.start(); },
+                destroy() { this.stop(); },
                 next() { this.current = (this.current + 1) % this.slides.length; },
                 prev() { this.current = (this.current - 1 + this.slides.length) % this.slides.length; }
              }"
+             @mouseenter="stop()"
+             @mouseleave="start()"
              class="relative bg-light-primary overflow-hidden">
         @if ($slideItems->isNotEmpty())
             <div class="max-w-7xl mx-auto px-4 sm:px-page-margin py-section-sm lg:py-section-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
@@ -81,6 +96,7 @@
                     <div class="w-full max-w-[320px] rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
                         <img src="{{ $welcomePage->imageUrl() }}"
                              alt="{{ $welcomePage->meta['leader_name'] ?? 'Pimpinan Universitas Garut' }}"
+                             loading="lazy"
                              class="w-full h-[360px] object-cover object-top">
                     </div>
                 </div>
@@ -229,6 +245,7 @@
                 <div class="rounded-lg overflow-hidden border border-light-outline-variant shadow-sm">
                     <img src="{{ $featuredFacility ? $featuredFacility->imageUrl() : asset('images/fasilitas-default.svg') }}"
                          alt="{{ $featuredFacility?->name ?? 'Fasilitas Universitas Garut' }}"
+                         loading="lazy"
                          class="w-full h-64 sm:h-[380px] object-cover">
                 </div>
             </div>

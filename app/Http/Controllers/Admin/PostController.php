@@ -22,6 +22,7 @@ class PostController extends Controller
         $status = trim((string) $request->query('status', ''));
 
         $posts = Post::query()
+            ->with('author')
             ->where('type', $type)
             ->when($search !== '', fn ($q) => $q->whereLike('title', "%{$search}%"))
             ->when(in_array($status, [Post::STATUS_DRAFT, Post::STATUS_PUBLISHED], true), fn ($q) => $q->where('status', $status))
@@ -74,6 +75,7 @@ class PostController extends Controller
         $status = trim((string) $request->query('status', ''));
 
         $posts = Post::query()
+            ->with('author')
             ->where('type', $type)
             ->when($search !== '', fn ($q) => $q->whereLike('title', "%{$search}%"))
             ->when(in_array($status, [Post::STATUS_DRAFT, Post::STATUS_PUBLISHED], true), fn ($q) => $q->where('status', $status))
